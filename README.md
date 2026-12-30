@@ -1,5 +1,7 @@
 # Introduction(소개)
 
+![2025-09-26_Distance-Between-A-Point-And-A-Line](2025-09-26_점과_직선_사이에_거리_증명(오늘의개발노트p.682).png)
+
 Distance between a point and a line.
 
 ## Videos(영상)
